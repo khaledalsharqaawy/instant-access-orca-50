@@ -1,0 +1,29 @@
+Instant Access for Orca 50
+==========================
+
+This is the Linux version of the Instant Access add-on.
+
+The original add-on was written for NVDA by Kamal Yaser:
+  https://github.com/kamalyaser31/instantAccess
+  License: GNU General Public License, version 2 (GPL-2.0)
+
+This Linux version is a full conversion for Orca 50 on Ubuntu 26.04. It is
+written for Orca and is not the same code as the NVDA add-on.
+
+Because the original project is licensed GPL-2.0, this repository is
+distributed under the same license. The full text is in the LICENSE file.
+
+The Orca version is produced by Khaled Al-Sharqawy.
+
+---
+
+بالعربي:
+
+الإضافة الأصلية كانت لـ NVDA، من صنع الأستاذ كمال ياسر
+(https://github.com/kamalyaser31/instantAccess)، وترخيصها GPL-2.0.
+
+دي نسخة لينكس كاملة: تحويل لأوركا ٥٠ على أوبونتو ٢٦، بكود مكتوب لأوركا.
+
+المستودع ده بنفس ترخيص المشروع الأصلي: GPL-2.0. النص الكامل في ملف LICENSE.
+
+النسخة الأوركا من إنتاج خالد الشرقاوي.

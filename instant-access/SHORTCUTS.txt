@@ -1,0 +1,34 @@
+Instant Access shortcuts
+========================
+
+Anywhere (Orca key is Insert):
+  Insert+Ctrl+E          Turn Instant Access mode on or off
+  Insert+Shift+E         Say the name of the focused application
+  Insert+Shift+E twice   Copy that name to the clipboard
+  Insert+Ctrl+Alt+E      Open the settings window
+
+Inside Instant Access mode (you hear "Instant Access on"):
+  Your item shortcut     Runs that item. Any key works: letters, digits, F keys,
+                         arrows, or a combination with Ctrl, Alt and Shift.
+  F1                     Lists the items you can use here. The mode stays on.
+  F2                     Opens the settings window.
+  Escape                 Cancels. Nothing runs.
+  Insert+Ctrl+E          Turns the mode off.
+  If you press nothing for 15 seconds the mode turns itself off.
+
+Escape, F1 and F2 (without Ctrl, Alt or Shift) are used by the mode, so an item
+cannot use them. Ctrl+F1 or Shift+F2 are fine.
+
+An item key that Orca itself uses (for example H, next heading) wins while the
+mode is on: Orca's command is paused and comes back when the mode ends. A key
+that is neither an item nor an Orca command goes to the application.
+
+All four shortcuts above are Orca commands, so they can be changed like any
+other Orca command, in Orca's preferences under Keybindings, group
+"Instant Access". If one of them is already used by another Orca command,
+Instant Access does not take it, and says so when Orca starts.
+
+In the settings window (Alt plus the underlined letter, or Tab to move):
+  Add item, Edit item, Delete item, Test item, Import, Export, Verbosity, Close
+Changes are saved at once. They work the next time you turn the mode on, with
+no need to restart Orca.

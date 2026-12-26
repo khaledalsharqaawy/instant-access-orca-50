@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "verbosity": "beginner",
+  "items": [
+    {
+      "id": "example-news",
+      "name": "Morning news",
+      "shortcut": "n",
+      "app": "",
+      "interval": 1.5,
+      "actions": [
+        {"type": "website", "path": "https://www.bbc.com/news"},
+        {"type": "website", "path": "https://www.reuters.com"}
+      ]
+    },
+    {
+      "id": "example-downloads",
+      "name": "Open Downloads folder",
+      "shortcut": "d",
+      "app": "",
+      "interval": 0,
+      "actions": [
+        {"type": "folder", "path": "~/Downloads"}
+      ]
+    },
+    {
+      "id": "example-thanks",
+      "name": "Thank you message",
+      "shortcut": "ctrl+t",
+      "app": "",
+      "interval": 0,
+      "actions": [
+        {"type": "snippet", "snippet_mode": "paste", "text": "Thank you very much. I appreciate your help."}
+      ]
+    },
+    {
+      "id": "example-calc",
+      "name": "Start calculator",
+      "shortcut": "f9",
+      "app": "",
+      "interval": 0,
+      "actions": [
+        {"type": "program", "path": "gnome-calculator", "args": ""}
+      ]
+    }
+  ]
+}
