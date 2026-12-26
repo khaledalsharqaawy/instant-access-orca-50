@@ -1,5 +1,7 @@
 # Instant Access لأوركا ٥٠ (نسخة لينكس)
 
+**من إنتاج خالد الشرقاوي**
+
 **الإضافة الأصلية كانت لـ NVDA، من صنع الأستاذ كمال ياسر:** [github.com/kamalyaser31/instantAccess](https://github.com/kamalyaser31/instantAccess)
 
 دي **نسخة لينكس كاملة** منها: تحويل لأوركا ٥٠ على أوبونتو ٢٦، بكود مكتوب لأوركا (مش نفس كود NVDA). ترخيص المشروع الأصلي **GPL-2.0**، والمستودع ده بنفس الترخيص: شوف [LICENSE](LICENSE) و[NOTICE](NOTICE).
